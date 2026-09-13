@@ -26,7 +26,7 @@ venue_address:
   locality: Frimley
   region: Surrey
   postcode: GU16 7AQ
-booking_url: https://www.trybooking.com/uk/events/landing/120893
+booking_url: https://www.trybooking.com/uk/event/120893/sessions
 show_logo: uploads/ACVHM-Logo.png
 cover_image: uploads/ACVHM-Cover.jpg
 charity:
