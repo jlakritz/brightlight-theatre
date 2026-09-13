@@ -42,3 +42,5 @@ When crime novelist Agatha Crusty arrives in the sleepy village of Chortleby for
 As the Christmas panto rehearsals continue, tensions rise, secrets emerge and the body count climbs. Can Agatha work out who's behind it all before anyone else meets an untimely end?
 
 A festive comedy murder-mystery to kick off your Christmas, from Frimley's award-winning Brightlight Theatre.
+
+Suitable for ages 12+
