@@ -94,7 +94,7 @@ story_pull_quote:
 
 playwright:
   name: Derek Webb
-  image: uploads/derek-webb.jpg
+  image: https://www.stagescripts.com/cdn/shop/collections/webb_derek_26c3ecef-c98c-492c-97fa-c728172acf61.jpg?v=1759223060&width=540
   bio: >-
     Derek Webb is a playwright, screenwriter, poet and author. Originally from
     Surrey, he moved to Pembrokeshire in 2001 - in his own words, to get away
