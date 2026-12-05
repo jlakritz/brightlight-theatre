@@ -6,7 +6,7 @@ date: 2026-12-04
 author: by Gail Young
 hero_details: 17th and 24th April at St. Peter's Church Hall, Frimley
 details: 17th and 24th April at St. Peter's Church Hall, Frimley
-eyebrow: Coming Soon
+eyebrow: Our April 2027 Production
 running_time: TBC
 licence: >-
   This amateur production of “Cheshire Cats” is presented by arrangement with
