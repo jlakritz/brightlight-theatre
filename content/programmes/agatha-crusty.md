@@ -364,6 +364,13 @@ interviews:
         a: >-
           Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet,
           consectetur, adipisci velit.
+charity:
+  name: KatCanDo
+  url: https://www.katcando.org.uk/
+  image: uploads/katcando.png
+  description: >-
+    10% of proceeds from these performances go to our friends at KatCanDo, who
+    do so much to support people affected by cancer in our local community.
 next_show:
   title: Cheshire Cats
   author: by Gail Young
