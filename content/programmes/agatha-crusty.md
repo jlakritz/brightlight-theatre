@@ -78,24 +78,16 @@ playwright:
   name: Derek Webb
   bio: >-
     Derek Webb is a playwright, screenwriter, poet and author. Originally from
-    Surrey, he moved to Pembrokeshire in 2001 - in his own words, to get away
-    from the M25.
-
-
-    Alongside his own writing, Derek has abridged many dozens of books for major
-    publishers including Hodder Headline, Random House and HarperCollins. He has
-    also written shorter pieces for younger readers, and a series of audio and
-    book packages for children learning to read, called *Popplejoy and…*
-
-
-    *Agatha Crusty and the Village Hall Murders* is the first in his series of
-    Agatha Crusty comedy murder mysteries, which now runs to six plays. It has
-    been staged by amateur companies across the UK, as well as in the USA and
-    Australia, with the laughs piling up as fast as the bodies wherever it goes.
-
-
-    You can find out more about Derek's work at
-    [derekwebb.co.uk](https://www.derekwebb.co.uk).
+    Surrey, he moved to Pembrokeshire in 2001. Alongside his own writing, Derek
+    has abridged many dozens of books. He has also written shorter pieces for
+    younger readers, and a series of audio and book packages for children
+    learning to read. Agatha Crusty and the Village Hall Murders is the first in
+    his series of Agatha Crusty comedy murder mysteries, which now runs to six
+    plays. It has been staged by amateur companies across the UK, as well as in
+    the USA and Australia, with the laughs piling up as fast as the bodies
+    wherever it goes.You can find out more about Derek's work at
+    https://www.derekwebb.co.uk.
+  image: uploads/derekwebb.jpg
 cast:
   - role: Harry / PC Lockett
     name: Andy Oldham
