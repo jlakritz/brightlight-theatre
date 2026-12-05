@@ -245,8 +245,6 @@ cast_pull_quote:
 crew:
   - role: Director
     name: Alison Lake
-  - role: Written by
-    name: Derek Webb
   - role: Stage Manager
     name: Judy Price
   - role: Set Design and Build
