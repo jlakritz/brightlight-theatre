@@ -323,6 +323,11 @@ content:
         label: Show Title
         type: string
         required: true
+      - name: aliases
+        label: Aliases
+        type: string
+        list: true
+        description: Relative URLs that redirect to this page (e.g., /old-url)
       - name: sitemap
         label: Sitemap Settings
         type: object
