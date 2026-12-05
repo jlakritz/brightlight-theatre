@@ -335,23 +335,26 @@ interviews:
           Agatha Crusty is a crime novelist who's rather better at solving
           murders than the police. What's she like to play?
         a: >-
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
-          minim veniam, quis nostrud exercitation ullamco laboris.
+          Having always enjoyed the Miss Marple stories, it’s been great fun
+          playing Agatha and   listening and looking for clues along the way.
       - q: Is there any of you in Agatha - or are you a lot sharper than she is?
         a: >-
-          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
-          dolore eu fugiat nulla pariatur.
+          I’d have to say I’m not like Agatha but I could learn from her
+          restraint and considered responses. I wish I could say I’m sharper but
+          sadly I’m not.
       - q: >-
           Do you have a favourite moment in the show you can tell us about
           without giving away whodunnit?
         a: >-
-          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
-          accusantium doloremque laudantium, totam rem aperiam.
+          My favourite moment in the show, and one I’m going to find hard not to
+          laugh in, is when all the suspects are being interviewed by DI Twigg.
+          I sit opposite the ‘suspects’ and can see them struggling to keep
+          straight faces, and that is very infectious.
       - q: What would you say to anyone who's thinking of joining Brightlight?
         a: >-
-          Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet,
-          consectetur, adipisci velit.
+          I’d say please come along one evening and give us a try, you’ll be
+          very welcome, and you may, like me, be very glad that you did.
+          Brightlights is a great drama group to be a part of.
 charity:
   name: KatCanDo
   url: https://www.katcando.org.uk/
