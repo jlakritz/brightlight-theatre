@@ -2,7 +2,7 @@
 title: Cheshire Cats
 status: current
 onsale: true
-date: 2026-12-05
+date: 2026-12-04
 author: by Gail Young
 hero_details: 17th and 24th April at St. Peter's Church Hall, Frimley
 details: 17th and 24th April at St. Peter's Church Hall, Frimley
