@@ -1,9 +1,9 @@
 ---
 title: Agatha Crusty and the Village Hall Murders
-sitemap:
-  disable: true
 aliases:
   - /agatha
+sitemap:
+  disable: true
 production_url: /productions/agatha-crusty-and-the-village-hall-murders/
 tagline: Nothing much ever happens in Chortleby. Famous last words…
 cover_image: uploads/ACVHM-Cover.jpg
@@ -91,10 +91,12 @@ cast:
     name: Andy Oldham
     image: uploads/andy.jpg
     bio: >-
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-      veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-      commodo consequat.
+      After getting the taste for acting from various murder mystery events, I
+      joined Brightlight almost exactly two years ago. My first production was
+      Glorious! which I loved being a small part of, since then I’ve enjoyed
+      being part of the company and taking bigger parts. Watching a play come
+      together as we rehearse is a lot of fun and I’m sure you’ll love the end
+      result when you see what we’ve done with ‘Agatha’.
     credits: >-
       Previous Brightlight shows include: Glorious, Almost Holmes, Entertaining
       Angels
