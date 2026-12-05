@@ -39,3 +39,5 @@ charity:
 ## "I must admit I am a bit nervous, though. Thirteen miles is a long way!"
 
 Matching cat outfits, sore feet and one very long walk. When the Cheshire Cats team sets out to speedwalk the London Moonwalk for charity, every one of them has her own reason for lacing up the trainers. Part girls' night out, part mission to support a cause close to many hearts, Gail Young's much-loved comedy - inspired by her own Moonwalk experience - is full of laughs, with a few tears along the way.
+
+As well as our usual donation to KatCanDo, we will also be donating to Walk The Walk as part of this production.
