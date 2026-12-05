@@ -263,7 +263,7 @@ crew:
 rehearsal_gallery:
   - type: photo
     image: uploads/ACVHM-rehearsal-01.jpg
-    caption: :Laureen Rees and Gillian Luck look unimpressed in rehearsals!
+    caption: Laureen Rees and Gillian Luck look unimpressed in rehearsals!
   - type: photo
     image: uploads/ACVHM-rehearsal-02.jpg
     caption: Andrea Walsh reacts to the news of another dead body!
