@@ -375,7 +375,7 @@ next_show:
   dates: 17th and 24th April 2027
   venue: TBC
   price: TBC
-  cover_image: uploads/CheshireCats-Promo.jpg
+  cover_image: uploads/CCats.png
   booking_url: https://www.trybooking.com/uk/events/landing/TBC
   booking_text: Book Tickets for Cheshire Cats
   production_url: https://brightlight-theatre.co.uk/productions/
