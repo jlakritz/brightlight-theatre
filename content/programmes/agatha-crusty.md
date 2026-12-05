@@ -55,10 +55,6 @@ synopsis: >-
   award-winning Brightlight Theatre.
 
 
-  **"Well, you won't find any murders round here. Nothing much ever happens in
-  Chortleby!" Famous last words…**
-
-
   When crime novelist Agatha Crusty arrives in the sleepy village of Chortleby
   for Christmas, she expects a quiet visit. Instead, she finds herself caught up
   in a series of mysterious deaths connected to the village hall committee. And
@@ -167,12 +163,14 @@ cast:
     name: Jamie Lakritz
     image: uploads/jamie.jpg
     bio: >-
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-      veniam, quis nostrud exercitation ullamco laboris.
+      Jamie is a founding member of Brightlight, and currently serves as
+      Artistic Director. He's not normally found on the stage, having switched
+      his focus to playwriting instead. However, when the part of an incompetent
+      police detective came up, he couldn't resist. He's also a member of the
+      theatrical improv group, The Pretend Company.
     credits: >-
-      Previous Brightlight shows include: Lorem Ipsum, Dolor Sit Amet,
-      Consectetur
+      Previous Brightlight shows include: Bleak Expectations, Don't Dress For
+      Dinner, Time of my Life
   - role: Maisie
     name: Laureen Rees
     image: uploads/laureen.jpg
