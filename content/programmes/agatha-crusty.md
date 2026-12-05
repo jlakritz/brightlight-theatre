@@ -313,15 +313,6 @@ rehearsal_gallery:
   - type: photo
     image: uploads/ACVHM-rehearsal-17.jpg
     caption: Lorem ipsum - caption TBC
-  - type: photo
-    image: uploads/ACVHM-rehearsal-18.jpg
-    caption: Lorem ipsum - caption TBC
-  - type: photo
-    image: uploads/ACVHM-rehearsal-19.jpg
-    caption: Lorem ipsum - caption TBC
-  - type: photo
-    image: uploads/ACVHM-rehearsal-20.jpg
-    caption: Lorem ipsum - caption TBC
 rehearsal_pull_quote:
   text: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   attribution: Character, Agatha Crusty and the Village Hall Murders
