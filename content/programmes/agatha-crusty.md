@@ -317,7 +317,7 @@ rehearsal_pull_quote:
   attribution: Agatha, Agatha Crusty and the Village Hall Murders
 interviews:
   - person: Denise Butcher, Agatha
-    subject: On playing the world's most unassuming crime-solver.
+    subject: We asked Denise what it's like playing the world's most unassuming crime-solver and being a member of Brightlight.
     image: uploads/denise.jpg
     q_and_a:
       - q: >-
@@ -332,24 +332,11 @@ interviews:
           Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
           dolore eu fugiat nulla pariatur.
       - q: >-
-          The play is a comedy murder-mystery. What's the trick to getting a
-          laugh out of a dead body?
-        a: >-
-          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-          officia deserunt mollit anim id est laborum.
-      - q: >-
           Do you have a favourite moment in the show you can tell us about
           without giving away whodunnit?
         a: >-
           Sed ut perspiciatis unde omnis iste natus error sit voluptatem
           accusantium doloremque laudantium, totam rem aperiam.
-      - q: >-
-          If a murder happened at your village hall, who would your prime
-          suspect be?
-        a: >-
-          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut
-          fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem
-          sequi nesciunt.
       - q: What would you say to anyone who's thinking of joining Brightlight?
         a: >-
           Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet,
