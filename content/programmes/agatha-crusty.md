@@ -2,6 +2,8 @@
 title: Agatha Crusty and the Village Hall Murders
 sitemap:
   disable: true
+aliases:
+  - /agatha
 production_url: /productions/agatha-crusty-and-the-village-hall-murders/
 tagline: Nothing much ever happens in Chortleby. Famous last words…
 cover_image: uploads/ACVHM-Cover.jpg
