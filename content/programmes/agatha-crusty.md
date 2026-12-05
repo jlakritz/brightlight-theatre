@@ -378,5 +378,5 @@ next_show:
   cover_image: uploads/CCats-Logo.png
   booking_url: https://www.trybooking.com/uk/events/landing/130018?track=acvhm-prog&utm_source=website&utm_medium=referral&utm_campaign=acvhm&utm_content=programme
   booking_text: Book Tickets for Cheshire Cats
-  production_url: https://brightlight-theatre.co.uk/productions/
+  production_url: https://brightlight-theatre.co.uk/productions/cheshire-cats/
 ---
