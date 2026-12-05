@@ -2,6 +2,8 @@
 title: Agatha Crusty and the Village Hall Murders
 sitemap:
   disable: true
+aliases:
+  - /agatha
 production_url: /productions/agatha-crusty-and-the-village-hall-murders/
 tagline: Nothing much ever happens in Chortleby. Famous last words…
 cover_image: uploads/ACVHM-Cover.jpg
@@ -264,58 +266,58 @@ crew:
 rehearsal_gallery:
   - type: photo
     image: uploads/ACVHM-rehearsal-01.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: :Laureen Rees and Gillian Luck look unimpressed in rehearsals!
   - type: photo
     image: uploads/ACVHM-rehearsal-02.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Andrea Walsh reacts to the news of another dead body!
   - type: photo
     image: uploads/ACVHM-rehearsal-03.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Ellen Pickford and Andrea Walsh discuss a senstive topic.
   - type: photo
     image: uploads/ACVHM-rehearsal-04.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Denise Butcher looking both wise and angelic.
   - type: photo
     image: uploads/ACVHM-rehearsal-05.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: The cast and crew watch on as a scene is rehearsed.
   - type: photo
     image: uploads/ACVHM-rehearsal-06.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Laureen Rees shocked to be accused of murder! In the play thankfully.
   - type: photo
     image: uploads/ACVHM-rehearsal-07.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Charlotte Goswell enjoying the scene!
   - type: photo
     image: uploads/ACVHM-rehearsal-08.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: No one wears a flat cap better than Gillian Luck.
   - type: photo
     image: uploads/ACVHM-rehearsal-09.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Assorted suspects being suspicious.
   - type: photo
     image: uploads/ACVHM-rehearsal-10.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Denise Butcher solving the crime and saving the day.
   - type: photo
     image: uploads/ACVHM-rehearsal-11.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Our stage manager, Judy Price, keeping us all on task.
   - type: photo
     image: uploads/ACVHM-rehearsal-12.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Whilst Alison Lake, our esteemed director, watches the rehearsal, Douglas Brown, Production Secretary, keeps an eye on the script.
   - type: photo
     image: uploads/ACVHM-rehearsal-13.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Jamie Lakritz looking pleased with himself before Laureen Rees tackles him with the mop.
   - type: photo
     image: uploads/ACVHM-rehearsal-14.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Andrea Walsh and Jamie Lakritz discuss important clues!
   - type: photo
     image: uploads/ACVHM-rehearsal-15.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Collette Cooper being all glamorous!
   - type: photo
     image: uploads/ACVHM-rehearsal-16.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Jamie Lakritz has seen something shocking in that knitting pattern.
   - type: photo
     image: uploads/ACVHM-rehearsal-17.jpg
-    caption: Lorem ipsum - caption TBC
+    caption: Andy Oldham in full police uniform eyes up his next arrest.
 rehearsal_pull_quote:
-  text: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-  attribution: Character, Agatha Crusty and the Village Hall Murders
+  text: It's pronounced Croosty, not Crusty.
+  attribution: Agatha, Agatha Crusty and the Village Hall Murders
 interviews:
   - person: Denise Butcher, Agatha
     subject: On playing the world's most unassuming crime-solver.
