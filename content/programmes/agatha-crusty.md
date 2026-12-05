@@ -325,7 +325,7 @@ interviews:
     subject: >-
       We asked Denise what it's like playing the world's most unassuming
       crime-solver and being a member of Brightlight.
-    image: uploads/denise.jpg
+    image: uploads/ACVHM-rehearsal-04.jpg
     q_and_a:
       - q: >-
           Agatha Crusty is a crime novelist who's rather better at solving
