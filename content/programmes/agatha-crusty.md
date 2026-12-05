@@ -96,8 +96,7 @@ cast:
       veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
       commodo consequat.
     credits: >-
-      Previous Brightlight shows include: Lorem Ipsum, Dolor Sit Amet,
-      Consectetur
+      Previous Brightlight shows include: Glorious, Almost Holmes, Entertaining Angels
   - role: Agatha
     name: Denise Butcher
     image: uploads/denise.jpg
@@ -129,8 +128,7 @@ cast:
       unde omnis iste natus error sit voluptatem accusantium doloremque
       laudantium.
     credits: >-
-      Previous Brightlight shows include: Lorem Ipsum, Dolor Sit Amet,
-      Consectetur
+      Previous Brightlight shows include: Almost Holmes, Farndale Avenue Murder Mystery, Holly & Ivy
   - role: Eleanor
     name: Andrea Walsh
     image: uploads/andrea.jpg
@@ -239,8 +237,7 @@ cast:
       tempor incididunt ut labore et dolore magna aliqua. Itaque earum rerum hic
       tenetur a sapiente delectus.
     credits: >-
-      Previous Brightlight shows include: Lorem Ipsum, Dolor Sit Amet,
-      Consectetur
+      Previous Brightlight shows include: Almost Holmes, Entertaining Angels
 cast_pull_quote:
   text: Snow White in the nuddy? That'll pack the punters in!
   attribution: Oliver Truscott-Pratt, Agatha Crusty and the Village Hall Murders
