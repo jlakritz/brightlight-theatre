@@ -4,7 +4,7 @@ sitemap:
   disable: true
 production_url: /productions/agatha-crusty-and-the-village-hall-murders/
 tagline: Nothing much ever happens in Chortleby. Famous last words…
-cover_image: uploads/ACVHMCover.jpg
+cover_image: uploads/ACVHM-Cover.jpg
 performance_dates: 11th and 12th December 2026
 venue: St Peter's Church Hall, Frimley
 directors_note:
