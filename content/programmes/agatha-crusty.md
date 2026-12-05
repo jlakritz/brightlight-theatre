@@ -2,8 +2,6 @@
 title: Agatha Crusty and the Village Hall Murders
 sitemap:
   disable: true
-aliases:
-  - /agatha
 production_url: /productions/agatha-crusty-and-the-village-hall-murders/
 tagline: Nothing much ever happens in Chortleby. Famous last words…
 cover_image: uploads/ACVHM-Cover.jpg
@@ -96,7 +94,8 @@ cast:
       veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
       commodo consequat.
     credits: >-
-      Previous Brightlight shows include: Glorious, Almost Holmes, Entertaining Angels
+      Previous Brightlight shows include: Glorious, Almost Holmes, Entertaining
+      Angels
   - role: Agatha
     name: Denise Butcher
     image: uploads/denise.jpg
@@ -128,7 +127,8 @@ cast:
       unde omnis iste natus error sit voluptatem accusantium doloremque
       laudantium.
     credits: >-
-      Previous Brightlight shows include: Almost Holmes, Farndale Avenue Murder Mystery, Holly & Ivy
+      Previous Brightlight shows include: Almost Holmes, Farndale Avenue Murder
+      Mystery, Holly & Ivy
   - role: Eleanor
     name: Andrea Walsh
     image: uploads/andrea.jpg
@@ -236,8 +236,7 @@ cast:
       Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
       tempor incididunt ut labore et dolore magna aliqua. Itaque earum rerum hic
       tenetur a sapiente delectus.
-    credits: >-
-      Previous Brightlight shows include: Almost Holmes, Entertaining Angels
+    credits: "Previous Brightlight shows include: Almost Holmes, Entertaining Angels"
 cast_pull_quote:
   text: Snow White in the nuddy? That'll pack the punters in!
   attribution: Oliver Truscott-Pratt, Agatha Crusty and the Village Hall Murders
@@ -248,6 +247,8 @@ crew:
     name: Judy Price
   - role: Set Design and Build
     name: John Pibworth
+  - role: Production Secretary
+    name: Douglas Brown
   - role: Costume
     name: Allaine Walsh
   - role: Lighting
@@ -296,10 +297,14 @@ rehearsal_gallery:
     caption: Our stage manager, Judy Price, keeping us all on task.
   - type: photo
     image: uploads/ACVHM-rehearsal-12.jpg
-    caption: Whilst Alison Lake, our esteemed director, watches the rehearsal, Douglas Brown, Production Secretary, keeps an eye on the script.
+    caption: >-
+      Whilst Alison Lake, our esteemed director, watches the rehearsal, Douglas
+      Brown, Production Secretary, keeps an eye on the script.
   - type: photo
     image: uploads/ACVHM-rehearsal-13.jpg
-    caption: Jamie Lakritz looking pleased with himself before Laureen Rees tackles him with the mop.
+    caption: >-
+      Jamie Lakritz looking pleased with himself before Laureen Rees tackles him
+      with the mop.
   - type: photo
     image: uploads/ACVHM-rehearsal-14.jpg
     caption: Andrea Walsh and Jamie Lakritz discuss important clues!
@@ -317,7 +322,9 @@ rehearsal_pull_quote:
   attribution: Agatha, Agatha Crusty and the Village Hall Murders
 interviews:
   - person: Denise Butcher, Agatha
-    subject: We asked Denise what it's like playing the world's most unassuming crime-solver and being a member of Brightlight.
+    subject: >-
+      We asked Denise what it's like playing the world's most unassuming
+      crime-solver and being a member of Brightlight.
     image: uploads/denise.jpg
     q_and_a:
       - q: >-
