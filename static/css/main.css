@@ -621,6 +621,31 @@ em {
 }
 
 
+.soldout-banner{
+  position:absolute;
+  top:20px;
+  left:20px;
+  z-index:3;
+  padding:.45rem .9rem;
+  background:var(--pink);
+  color:#fff;
+  font-size:.8rem;
+  font-weight:800;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  border-radius:999px;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.soldout-banner--card{
+  top:1rem;
+  left:auto;
+  right:1rem;
+  font-size:.7rem;
+  padding:.4rem .7rem;
+}
+
+
 .hero-split__text-inner {
   max-width: 50rem;
   margin-left: auto;

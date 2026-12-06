@@ -8,6 +8,8 @@
 <a class="card" href="{{ $p.RelPermalink }}" data-umami-event="View Production" data-umami-event-production="{{ $p.Title  }}"  data-umami-event-location="">
   <div class="card__image" style="background-image:url('{{ $p.Params.cover_image | absURL}}')">
     <span class="badge">{{ $badge }}</span>
+    {{ if $p.Params.soldout }}<span class="soldout-banner soldout-banner--card">Sold out</span>{{ end }}
+
   </div>
   <div class="card__body">
     <h3 class="card__title">{{ $p.Title }}</h3>
