@@ -2,6 +2,7 @@
 title: Agatha Crusty and the Village Hall Murders
 status: current
 onsale: true
+soldout: true
 date: 2026-12-05
 author: by Derek Webb
 hero_details: 11th and 12th December at St. Peter's Church Hall, Frimley
@@ -27,6 +28,7 @@ venue_address:
   region: Surrey
   postcode: GU16 7AQ
 booking_url: https://www.trybooking.com/uk/event/120893/sessions
+booking_text: Very limited availability left.
 show_logo: uploads/ACVHM-Logo.png
 cover_image: uploads/ACVHM-Cover.jpg
 charity:
