@@ -44,6 +44,6 @@ High heels and designer labels are out. Trainers and tracksuits are in!
 
 But when a last-minute substitute joins the team and isn't quite the athlete they were hoping for, the Cats discover that the hardest part of the walk might just be sticking together.
 
-A Fringe sell-out and still going strong, *Cheshire Cats* is a comedy with a big heart. Perfect for fans of *Calendar Girls*, *The Full Monty* and *Dinnerladies*, it's a sure bet you'll laugh, cheer and maybe shed a tear before the finish line.
+A Fringe sell-out and still going strong, **Cheshire Cats** is a comedy with a big heart. Perfect for fans of Calendar Girls, The Full Monty and Dinnerladies, it's a sure bet you'll laugh, cheer and maybe shed a tear before the finish line.
 
 As well as our usual donation to KatCanDo, we will also be donating to Walk The Walk as part of this production.
