@@ -38,6 +38,12 @@ charity:
 ---
 ## "I must admit I am a bit nervous, though. Thirteen miles is a long way!"
 
-Matching cat outfits, sore feet and one very long walk. When the Cheshire Cats team sets out to speedwalk the London Moonwalk for charity, every one of them has her own reason for lacing up the trainers. Part girls' night out, part mission to support a cause close to many hearts, Gail Young's much-loved comedy - inspired by her own Moonwalk experience - is full of laughs, with a few tears along the way.
+Hilary has the training schedule, the train tickets and a stopwatch she can't stop checking. Her team, the Cheshire Cats, has other priorities – a girly weekend in London, a bra-decorating night with plenty of wine, and the small matter of speed-walking thirteen miles through the capital at midnight to raise money for a breast cancer charity.
+
+High heels and designer labels are out. Trainers and tracksuits are in!
+
+But when a last-minute substitute joins the team and isn't quite the athlete they were hoping for, the Cats discover that the hardest part of the walk might just be sticking together.
+
+A Fringe sell-out and still going strong, *Cheshire Cats* is a comedy with a big heart. Perfect for fans of *Calendar Girls*, *The Full Monty* and *Dinnerladies*, it's a sure bet you'll laugh, cheer and maybe shed a tear before the finish line.
 
 As well as our usual donation to KatCanDo, we will also be donating to Walk The Walk as part of this production.
