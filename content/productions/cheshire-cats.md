@@ -2,6 +2,7 @@
 title: Cheshire Cats
 status: current
 onsale: true
+soldout: false
 date: 2026-12-04
 author: by Gail Young
 hero_details: 17th and 24th April at St. Peter's Church Hall, Frimley
@@ -36,7 +37,7 @@ charity:
   name: KatCanDo
   url: https://www.katcando.org.uk/
 ---
-## "I must admit I am a bit nervous, though. Thirteen miles is a long way!"
+## "I'm the pacemaker for this team and I don't want any stragglers!"
 
 Hilary has the training schedule, the train tickets and a stopwatch she can't stop checking. Her team, the Cheshire Cats, has other priorities – a girly weekend in London, a bra-decorating night with plenty of wine, and the small matter of speed-walking thirteen miles through the capital at midnight to raise money for a breast cancer charity.
 
