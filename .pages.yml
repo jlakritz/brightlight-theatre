@@ -40,7 +40,7 @@ content:
         label: Tickets On Sale
         type: boolean
       - name: soldout
-        label: Has the show sold out?
+        label: Sold out?
         type: boolean
       - name: date
         label: Publish Date
