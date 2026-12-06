@@ -39,6 +39,9 @@ content:
       - name: onsale
         label: Tickets On Sale
         type: boolean
+      - name: soldout
+        label: Has the show sold out?
+        type: boolean
       - name: date
         label: Publish Date
         type: date
