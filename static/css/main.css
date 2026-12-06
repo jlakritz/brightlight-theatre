@@ -1202,10 +1202,44 @@ em {
   flex-wrap:wrap;
 }
 
+/*.ticket-note{*/
+/*  color:rgba(255,255,255,.86);*/
+/*  font-size:.95rem;*/
+/*}*/
+
+
 .ticket-note{
-  color:rgba(255,255,255,.86);
-  font-size:.95rem;
+  display:inline-flex;
+  align-items:center;
+  gap:.5rem;
+  flex-basis:100%;
+  width:fit-content;
+  margin:.3rem 0 0;
+  padding:.5rem .9rem .5rem .7rem;
+  background:var(--surface-alt);
+  color:var(--text);
+  border:1px dashed var(--text);
+  border-radius:6px;
+  font-size:.9rem;
+  font-weight:700;
+  line-height:1.3;
 }
+
+.ticket-note__icon{
+  flex:none;
+  color:var(--pink);
+  animation:ticket-note-pulse 2s ease-in-out infinite;
+}
+
+@keyframes ticket-note-pulse{
+  0%,100%{ transform:scale(1); }
+  50%{ transform:scale(1.18); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .ticket-note__icon{ animation:none; }
+}
+
 
 .content-grid > *{
   min-width:0;
