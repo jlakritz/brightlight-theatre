@@ -1229,12 +1229,17 @@ em {
   padding:.55rem;
   background:var(--text);
   color:var(--yellow);
-  animation:ticket-note-pulse 2s ease-in-out infinite;
 }
 
 .ticket-note span{
   padding:.55rem .9rem;
   align-self:center;
+}
+
+.ticket-note__icon path{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:ticket-note-pulse 2s ease-in-out infinite;
 }
 
 @keyframes ticket-note-pulse{
@@ -1243,7 +1248,7 @@ em {
 }
 
 @media (prefers-reduced-motion: reduce){
-  .ticket-note__icon{ animation:none; }
+  .ticket-note__icon path{ animation:none; }
 }
 
 
