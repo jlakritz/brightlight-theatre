@@ -13,6 +13,8 @@ content:
         - title
         - status
         - date
+      sort:
+        - date
     fields:
       - name: title
         label: Show Title
