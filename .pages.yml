@@ -13,8 +13,9 @@ content:
         - title
         - status
         - date
-      sort:
-        - date
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Show Title
