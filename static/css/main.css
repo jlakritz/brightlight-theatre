@@ -1226,7 +1226,7 @@ em {
 .ticket-note__icon{
   box-sizing:content-box;
   flex:none;
-  padding:.55rem;
+  padding:.6rem;
   background:var(--text);
   color:var(--yellow);
 }

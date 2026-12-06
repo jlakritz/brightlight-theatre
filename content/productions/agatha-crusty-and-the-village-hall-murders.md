@@ -28,7 +28,7 @@ venue_address:
   region: Surrey
   postcode: GU16 7AQ
 booking_url: https://www.trybooking.com/uk/event/120893/sessions
-booking_text: Extremely limited availability.
+booking_text: NOTE: Extremely limited availability.
 show_logo: uploads/ACVHM-Logo.png
 cover_image: uploads/ACVHM-Cover.jpg
 charity:
