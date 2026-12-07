@@ -237,9 +237,13 @@ cast:
     name: Collette Cooper
     image: uploads/collette.jpg
     bio: >-
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Itaque earum rerum hic
-      tenetur a sapiente delectus.
+      Performing has been my happy place since childhood, leading me to study
+      drama at university and become a secondary school drama teacher. After
+      years of directing school musicals and pantomimes, I joined Brightlight
+      just over a year ago, and what a welcome I had! Being part of such a
+      wonderful, supportive group has brought my confidence roaring back and
+      made me feel right at home on stage again. Playing Mandy has been absolute
+      joy. I hope you love the show. Merry Christmas to you all!
     credits: "Previous Brightlight shows include: Almost Holmes, Entertaining Angels"
 cast_pull_quote:
   text: Snow White in the nuddy? That'll pack the punters in!
