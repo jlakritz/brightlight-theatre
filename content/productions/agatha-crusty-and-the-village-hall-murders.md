@@ -28,7 +28,7 @@ venue_address:
   region: Surrey
   postcode: GU16 7AQ
 booking_url: https://www.trybooking.com/uk/event/120893/sessions
-booking_text: "NOTE: Last two tickets available!!"
+booking_text: "NOTE: Just one ticket remaining!!"
 show_logo: uploads/ACVHM-Logo.png
 cover_image: uploads/ACVHM-Cover.jpg
 charity:
