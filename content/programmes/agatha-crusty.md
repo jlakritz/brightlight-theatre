@@ -126,10 +126,8 @@ cast:
     name: Gillian Luck
     image: uploads/gillian.jpg
     bio: >-
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-      tempor incididunt ut labore et dolore magna aliqua. Sed ut perspiciatis
-      unde omnis iste natus error sit voluptatem accusantium doloremque
-      laudantium.
+      I've been involved in local drama groups since I was 18. So that's a very
+      long time.
     credits: >-
       Previous Brightlight shows include: Almost Holmes, Farndale Avenue Murder
       Mystery, Holly & Ivy
