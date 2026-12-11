@@ -285,7 +285,7 @@ rehearsal_gallery:
     caption: The cast and crew watch on as a scene is rehearsed.
   - type: photo
     image: uploads/ACVHM-rehearsal-06.jpg
-    caption: Laureen Rees shocked to be accused of murder! In the play thankfully.
+    caption: Laureen Rees shocked by all the murders!
   - type: photo
     image: uploads/ACVHM-rehearsal-07.jpg
     caption: Charlotte Goswell enjoying the scene!
