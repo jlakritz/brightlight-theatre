@@ -1,8 +1,8 @@
 ---
 title: Agatha Crusty and the Village Hall Murders
-status: current
-onsale: true
-soldout: true
+status: archive
+onsale: false
+soldout: false
 date: 2026-12-05
 author: by Derek Webb
 hero_details: 11th and 12th December at St. Peter's Church Hall, Frimley
