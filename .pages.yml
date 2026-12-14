@@ -69,6 +69,9 @@ content:
         label: Performance Licence
         type: string
         description: Legal licence disclaimers etc
+      - name: programme
+        label: Digital programme link
+        type: string
       - name: performances
         label: Performance Dates & Times
         type: object
