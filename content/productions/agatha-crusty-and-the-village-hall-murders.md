@@ -10,6 +10,7 @@ details: 11th and 12th December at St. Peter's Church Hall, Frimley
 eyebrow: Coming Soon
 running_time: TBC
 licence: An amateur production by arrangement with Stagescripts Ltd
+programme: https://brightlight-theatre.co.uk/programmes/agatha-crusty/
 performances:
   - date: 2026-12-11
     time: 19:30
